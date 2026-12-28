@@ -23,30 +23,12 @@ class CustomHeader extends HTMLElement {
             
             <div class="section">
                 <ul id="header-menu">
-                    <li>
-                        <a href="index.html">
-                            <img src="site-images/flower-btn1.png" class="header-img-btn">
-                        </a>
-                    </li>
-                    <li>
-                        <a href="animation.html">
-                            <img src="site-images/flower-btn2.png" class="header-img-btn">
-                        </a>
-                    </li>
-                    <li>
-                        <a href="backgrounds.html">
-                            <img src="site-images/flower-btn3.png" class="header-img-btn">
-                        </a>
-                    </li>
-                    <li>
-                        <a href="blog.html">
-                            <img src="site-images/flower-btn4.png" class="header-img-btn">
-                        </a>
-                    </li>
-                    <li>
-                        <a href="#.html">
-                            <img src="site-images/flower-btn5.png" class="header-img-btn">
-                        </a>
+                    
+                     <a href="index.html" class="image-swap">
+                        <img src="site-images/cubeIdle.gif" alt="home" class="img-default" href="index.html">
+                        <img src="site-images/cubeActive.gif" alt="home" class="img-hover" href="index.html">
+                    </a>    
+
                     </li>
                 </ul>
             </div>

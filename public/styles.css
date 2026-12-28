@@ -3,7 +3,35 @@
         src: url(TAYBarro.woff);
       }
       
-      
+      /* Fix styles such that default image HIDES on hover*/
+
+      .image-swap {
+        position: relative; /* Stacks images on top of eachother */
+        display: inline-block;
+        /* width goes here later */
+      }
+
+      .image-swap img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+
+      .image-swap .img-hover {
+        position: absolute;
+        top: 0;
+        left: 0;
+        opacity: 0;
+      }
+
+      .image-swap:hover .img-hover {
+        opacity: 1;
+      }
+
+      .image-swap:hover .img-default {
+        opacity: 0;
+      }
+
       #name-art {
         display: flex;
         justify-content: center;
