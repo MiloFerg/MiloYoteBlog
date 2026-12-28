@@ -17,7 +17,7 @@ class CustomHeader extends HTMLElement {
             <link rel="stylesheet" href="styles.css">
             <div class="section" id="header">
                 <div id="name-header">
-                <img src="site-images/nametag_full.gif" id="name-art"></img>
+                <img src="site-images/nametag_full_outline.gif" id="name-art"></img>
                 </div>
             </div>
             

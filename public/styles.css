@@ -86,9 +86,16 @@
       }
       
       body {
-        font-family: "TAYBarro", Sans-Serif;
         color: white;
         background-image: url(sky.jpg);
+      }
+
+      h2 {
+        font-family: "TAYBarro", Sans-Serif;
+      }
+
+      p {
+        font-family: sans-serif;
       }
 
       /* Blog styles */
