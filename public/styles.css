@@ -24,6 +24,17 @@
         opacity: 0;
       }
 
+      .image-swap .header-text {
+        position: absolute;
+        top: 25%;
+        left: 25%;
+        font-size: 1.3em;
+        -webkit-text-stroke: 4px black;
+        paint-order: stroke fill;
+        font-family: TayBarro, sans-serif;
+        src: url(TAYBarro.woff);
+      }
+
       .image-swap:hover .img-hover {
         opacity: 1;
       }

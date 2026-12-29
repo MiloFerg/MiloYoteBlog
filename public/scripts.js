@@ -27,6 +27,13 @@ class CustomHeader extends HTMLElement {
                      <a href="index.html" class="image-swap">
                         <img src="site-images/cubeIdle.gif" alt="home" class="img-default" href="index.html">
                         <img src="site-images/cubeActive.gif" alt="home" class="img-hover" href="index.html">
+                        <h1 class="header-text">Home</h1>
+                    </a>    
+
+                    <a href="index.html" class="image-swap">
+                        <img src="site-images/torus-idle.gif" alt="portfolio" class="img-default" href="index.html">
+                        <img src="site-images/torus-active.gif" alt="portfolio" class="img-hover" href="portfolio.html">
+                        <h1 class="header-text">Artwork</h1>
                     </a>    
 
                     </li>
