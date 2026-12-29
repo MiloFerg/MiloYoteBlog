@@ -21,35 +21,30 @@ class CustomHeader extends HTMLElement {
                 </div>
             </div>
             
-            <div class="section">
-                <ul id="header-menu">
-                    
-                     <a href="index.html" class="image-swap">
-                        <img src="site-images/cubeIdle.gif" alt="home" class="img-default">
-                        <img src="site-images/cubeActive.gif" alt="home" class="img-hover">
-                        <h1 class="header-text">Home</h1>
-                    </a>    
+            <div class="section" id="header-menu">
+                <a href="index.html" class="image-swap">
+                    <img src="site-images/cubeIdle.gif" alt="home" class="img-default">
+                    <img src="site-images/cubeActive.gif" alt="home" class="img-hover">
+                    <h1 class="header-text">Home</h1>
+                </a>    
 
-                    <a href="animation.html" class="image-swap">
-                        <img src="site-images/torus-idle.gif" alt="Artwork" class="img-default">
-                        <img src="site-images/torus-active.gif" alt="Artwork" class="img-hover">
-                        <h1 class="header-text">Artwork</h1>
-                    </a>    
+                <a href="animation.html" class="image-swap">
+                    <img src="site-images/torus-idle.gif" alt="Artwork" class="img-default">
+                    <img src="site-images/torus-active.gif" alt="Artwork" class="img-hover">
+                    <h1 class="header-text">Artwork</h1>
+                </a>    
 
-                    <a href="backgrounds.html" class="image-swap">
-                        <img src="site-images/cyl-idle.gif" alt="Music" class="img-default">
-                        <img src="site-images/cyl-active.gif" alt="Music" class="img-hover">
-                        <h1 class="header-text">Music</h1>
-                    </a>    
+                <a href="backgrounds.html" class="image-swap">
+                    <img src="site-images/cyl-idle.gif" alt="Music" class="img-default">
+                    <img src="site-images/cyl-active.gif" alt="Music" class="img-hover">
+                    <h1 class="header-text">Music</h1>
+                </a>    
 
-                    <a href="blog.html" class="image-swap">
-                        <img src="site-images/cone-idle.gif" alt="blog" class="img-default">
-                        <img src="site-images/cone-active.gif" alt="blog" class="img-hover">
-                        <h1 class="header-text">Blog</h1>
-                    </a>    
-
-                    </li>
-                </ul>
+                <a href="blog.html" class="image-swap">
+                    <img src="site-images/cone-idle.gif" alt="blog" class="img-default">
+                    <img src="site-images/cone-active.gif" alt="blog" class="img-hover">
+                    <h1 class="header-text">Blog</h1>
+                </a>    
             </div>
          `
     }

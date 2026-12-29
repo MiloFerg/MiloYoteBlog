@@ -1,14 +1,52 @@
       @font-face {
         font-family: TayBarro;
-        src: url(TAYBarro.woff);
+        src: url(public/fonts/TAYBarro.woff);
+      }
+
+      @font-face {
+        font-family: Pixelta;
+        src: url(fonts/Pixelta.ttf);
       }
       
-      /* Fix styles such that default image HIDES on hover*/
+      @font-face {
+        font-family: DotGothic;
+        src: url(fonts/DotGothic16-Regular.ttf);
+      }
+      
+      /* Header name tag*/
+
+      #name-art {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        max-width: 50%;
+        max-height: auto;
+      }
+
+      #name-header {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      
+      #header-menu {
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          font-size: 1em;
+          font-weight: bold;
+          list-style: none;
+          padding: 0;
+          margin: 0;
+      }
+
+      /* Header buttons CSS */
 
       .image-swap {
-        position: relative; /* Stacks images on top of eachother */
+        position: relative; 
         display: inline-block;
-        /* width goes here later */
+        /* width goes here later? */
       }
 
       .image-swap img {
@@ -35,8 +73,9 @@
         font-size: 1.2em;
         -webkit-text-stroke: 4px black;
         paint-order: stroke fill;
-        font-family: TayBarro, sans-serif;
+        font-family: Pixelta, sans-serif;
         src: url(TAYBarro.woff);
+        color: white;
       }
 
       .image-swap:hover .img-hover {
@@ -47,153 +86,60 @@
         opacity: 0;
       }
 
-      #name-art {
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        color: white;
-        max-width: 50%;
-        max-height: auto;
-      }
-      
-      #about-img {
-        width: 200px;
-        height: 200px;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        color: white;
-        padding: 2%;
-        border-radius: 110px;
-      }
-      
-      #about-text {
-        padding: 2%;
-      }
-      
-      #name-header {
-        display: flex;
-        justify-content: center;
-        align-items: center;
-      }
-      
-      #header-menu {
-          display: flex;
-          justify-content: center;
-          align-items: center;
-          font-size: 1em;
-          font-weight: bold;
-          list-style: none;
-          padding: 0;
-          margin: 0;
-      }
-      
-      #footer { /* Consolidate later!*/
-        display: flex;
-        justify-content: center;
-        font-size: 0.8em;
-      }
-      
-      ul {
-        list-style-type: none;
-        margin: 0;
-        padding: 0;
-        overflow: hidden;
-        align-content: center;
-        }
-        
-      li {
-        float: left; /* This is what makes li's horizontal!!*/
-      }
 
-      li a {
-        display: block; /* Adds a padding but like not really? Look up what this does */
-        text-align: center;
-        padding: 16px;
-        text-decoration: none;
-      }
+      /* tabs styling */
+      
 
-      .header-img-btn {
-        width: 100px;
-        height: auto;
-        position: relative;
-        cursor: pointer;
-      }
-      
-      a {
-        color: white;
-      }
-      
-      a:hover {
-        color: yellow;
-      }
-      
       body {
         color: white;
         background-image: url(sky.jpg);
+        font-family: DotGothic;
       }
 
-      h2 {
-        font-family: "TAYBarro", Sans-Serif;
-      }
-
-      p {
-        font-family: sans-serif;
-      }
-
-      /* Blog styles */
-
-      .blogpost {
-        padding: 5%;
-        margin-left: 15%;
-        margin-right: 15%;
-        margin-top: 5%;
-        margin-bottom: 5%;
+      .page-tabs {
+        display: flex;
+        flex-wrap: wrap;
+        max-width: 600px;
+        margin: 50px auto;
+        padding: 10px;
         color: black;
-        background-color: rgb(255, 255, 255);
-        box-shadow: 12px 12px 10px 1px rgba(0, 0, 1, 0.3);
-        border-radius: 20px;
+        filter: drop-shadow(20px 20px 10px rgba(0,0,0,0.4));
       }
       
-      .blog-date {
-        font-style: italic;
-        color: grey;
+      .tab h2{
+        font-family: Pixelta;
+        font-size: 2.4em;
       }
 
-      button {
-        font-family: Georgia, serif;
-        border: 3px solid #3d88cd;
-        font-size: 1em;
-        padding: 2%;
+      .page-tabs input[type="radio"] {
+        display: none;
+      }
+
+      .page-tabs label { /* Tab Labels */
+        padding: 10px;
+        background-color: #cab254;
+        font-family: Pixelta, serif;
+        order: 0;
+        margin-left: 10px;
+        margin-right: 2px;
+        border-top-left-radius: 10px;
+        border-top-right-radius: 10px;
+      }
+
+      .page-tabs .tab {
+        width: 100%;
+        padding: 20px;
+        background-color: white;
+        display: none;
+        order: 1;
+        border-radius: 10px;
+      }
+      
+      .page-tabs input[type="radio"]:checked + label + .tab {
+        display: block;
+      }
+
+      .page-tabs input[type="radio"]:checked + label{
         background-color: white;
       }
-
-      button:hover {
-        font-family: Georgia, serif;
-        border: 3px solid #3d88cd;
-        font-size: 1em;
-        padding: 2%;
-        background-color: rgb(194, 194, 194);
-      }
       
-      button:active {
-        font-family: Georgia, serif;
-        border: 3px solid #3d88cd;
-        font-size: 1em;
-        padding: 2%;
-        background-color: #3d88cd;
-      }
-
-      img {
-        max-width: 100%;
-        height: auto;
-      }
-
-
-     iframe {
-          width: 100%;
-          height: 100%;
-          border: none;
-          display: block;
-          aspect-ratio: 16 / 9;
-      }
