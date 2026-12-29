@@ -26,9 +26,13 @@
 
       .image-swap .header-text {
         position: absolute;
-        top: 25%;
-        left: 25%;
-        font-size: 1.3em;
+        top: 50%;
+        left: 50%;
+        width: 100%;
+        transform: translate(-50%, -55%); /* Adjust Y value for different fonts if needed */
+        margin: 0px;
+        text-align: center;
+        font-size: 1.2em;
         -webkit-text-stroke: 4px black;
         paint-order: stroke fill;
         font-family: TayBarro, sans-serif;
