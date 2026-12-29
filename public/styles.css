@@ -149,6 +149,27 @@
       .page-tabs input[type="radio"]:checked + label{
         background-color: white;
       }
+
+      .page-tabs img {
+        max-width: 50%; /* Pictures only half size by default */
+        height: auto;
+        display: block;
+        margin: 0 auto; /* Centers content */
+      }
+
+      /* Alert styling */
+
+      .alert {
+        color: black;
+        background-color: rgba(255, 255, 255, .7);
+        text-align: center;
+        padding: 30px;
+        border-radius: 10px;
+        border: 2px dashed red;
+        margin: 30px;
+        font-size: 2em;
+        font-weight: 900;
+      }
       
       /* Footer styling */
 
