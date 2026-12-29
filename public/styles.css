@@ -13,6 +13,11 @@
         src: url(fonts/DotGothic16-Regular.ttf);
       }
       
+      ::selection {
+        background-color: black;
+        color: white;
+      }
+
       /* Header name tag*/
 
       #name-art {
@@ -94,6 +99,7 @@
         color: white;
         background-image: url(sky.jpg);
         font-family: DotGothic;
+        cursor: url(site-images/paw.png), auto;
       }
 
       .page-tabs {
@@ -124,6 +130,7 @@
         margin-right: 2px;
         border-top-left-radius: 10px;
         border-top-right-radius: 10px;
+        cursor: pointer;
       }
 
       .page-tabs .tab {
@@ -143,3 +150,24 @@
         background-color: white;
       }
       
+      /* Footer styling */
+
+      #footer ul, a {
+        color: white;
+        display: flex;
+        list-style: none;
+        gap: 20px;
+        justify-content: center;
+        align-items: center;
+      }
+
+      #footer ul a:hover {
+        background-color: black;
+        color: white;
+        display: flex;
+        list-style: none;
+        gap: 20px;
+        justify-content: center;
+        align-items: center;
+      }
+
