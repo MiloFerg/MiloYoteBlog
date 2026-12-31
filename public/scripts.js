@@ -28,13 +28,13 @@ class CustomHeader extends HTMLElement {
                     <h1 class="header-text">Home</h1>
                 </a>    
 
-                <a href="animation.html" class="image-swap">
+                <a href="artwork.html" class="image-swap">
                     <img src="site-images/torus-idle.gif" alt="Artwork" class="img-default">
                     <img src="site-images/torus-active.gif" alt="Artwork" class="img-hover">
                     <h1 class="header-text">Artwork</h1>
                 </a>    
 
-                <a href="backgrounds.html" class="image-swap">
+                <a href="music.html" class="image-swap">
                     <img src="site-images/cyl-idle.gif" alt="Music" class="img-default">
                     <img src="site-images/cyl-active.gif" alt="Music" class="img-hover">
                     <h1 class="header-text">Music</h1>
